@@ -1,6 +1,6 @@
 # A new versatile framework for centrifuge data inversion
 
-This repository contains the supplementary code for the research paper published in the Journal of Hydrology and Hydrodynamics. The code implements parametric correlations for analyzing capillary pressure-saturation relationships in centrifuge drainage experiments on porous media.
+This repository contains the supplementary code for the research paper published in the Journal of Hydrology and Hydromechanics. The code implements parametric correlations for analyzing capillary pressure-saturation relationships in centrifuge drainage experiments on porous media.
 
 <p align="center">
     <img src="pictures/graphical_abstract.jpg" alt="Graphical Abstract" width="90%" />
@@ -179,7 +179,7 @@ If you use this code in your research, please cite the corresponding paper:
 The paper is currently in early access and citation will be provided upon publication.
 ```
 
-To access the early view of the paper, please visit the [Journal of Hydrology and Hydrodynamics](https://www.uh.sav.sk/vc_articles/2026_74_4%20In%20progress%20Eler.pdf) website.
+To access the early view of the paper, please visit the [Journal of Hydrology and Hydromechanics](https://www.uh.sav.sk/vc_articles/2026_74_4%20In%20progress%20Eler.pdf) website.
 
 ## Dependencies
 
@@ -215,4 +215,4 @@ For questions about the code or methodology, please contact the corresponding au
 
 ## Acknowledgments
 
-This research was conducted as part of doctoral studies and represents supplementary material for the Journal of Hydrology and Hydrodynamics publication. This research was carried out in association with the ongoing R&D projects registered as ANP nº 23020-1, “Caracterização Experimental, Modelagem e Otimização de Processos de Injeção de Água Alternada Com Gás – WAG-EX Fase II" (UFRJ/Shell Brasil/ANP), sponsored by Shell Brasil Petróleo Ltda under the ANP R&D levy as “Compromisso de Investimentos com Pesquisa e Desenvolvimento”.
+This research was conducted as part of doctoral studies and represents supplementary material for the Journal of Hydrology and Hydromechanics publication. This research was carried out in association with the ongoing R&D projects registered as ANP nº 23020-1, “Caracterização Experimental, Modelagem e Otimização de Processos de Injeção de Água Alternada Com Gás – WAG-EX Fase II" (UFRJ/Shell Brasil/ANP), sponsored by Shell Brasil Petróleo Ltda under the ANP R&D levy as “Compromisso de Investimentos com Pesquisa e Desenvolvimento”.
