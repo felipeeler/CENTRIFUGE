@@ -1,0 +1,17 @@
+name: pcap
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14.5
+  - emcee=3.1.6
+  - h5py=3.16.0
+  - jupyter=1.1.1
+  - lmfit=1.3.4
+  - matplotlib=3.10.9
+  - numba=0.65.1
+  - numpy=2.4.6
+  - pandas=3.0.3
+  - pytest=9.0.3
+  - seaborn=0.13.2
+  - shapely=2.1.2
+  - tqdm=4.67.3
