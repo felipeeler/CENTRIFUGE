@@ -215,4 +215,4 @@ For questions about the code or methodology, please contact the corresponding au
 
 ## Acknowledgments
 
-This research was conducted as part of doctoral studies and represents supplementary material for the Journal of Hydrology and Hydromechanics publication. This research was carried out in association with the ongoing R&D projects registered as ANP nº 23020-1, “Caracterização Experimental, Modelagem e Otimização de Processos de Injeção de Água Alternada Com Gás – WAG-EX Fase II" (UFRJ/Shell Brasil/ANP), sponsored by Shell Brasil Petróleo Ltda under the ANP R&D levy as “Compromisso de Investimentos com Pesquisa e Desenvolvimento”.
+This repository represents supplementary material for the Journal of Hydrology and Hydromechanics publication. This research was carried out in association with the ongoing R&D projects registered as ANP nº 23020-1, “Caracterização Experimental, Modelagem e Otimização de Processos de Injeção de Água Alternada Com Gás – WAG-EX Fase II" (UFRJ/Shell Brasil/ANP), sponsored by Shell Brasil Petróleo Ltda under the ANP R&D levy as “Compromisso de Investimentos com Pesquisa e Desenvolvimento”.
